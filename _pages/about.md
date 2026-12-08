@@ -23,14 +23,15 @@ I am currently an Associate Professor in Visual Information Processing and Learn
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 One paper is accepted by AAAI'26.
+- *2026.06*: &nbsp;🎉🎉 One paper is accepted by T-PAMI.
+- *2026.05*: &nbsp;🎉🎉 Two papers are accepted by NeurIPS'26.
 - *2026.03*: &nbsp;🎉🎉 One papers is accepted by SIGGRAPH'26.
 - *2026.01*: &nbsp;🎉🎉 Two papers are accepted by ICLR'26.
 - *2025.09*: &nbsp;🎉🎉 Three papers are accepted by NeurIPS'25.
 - *2025.09*: &nbsp;🎉🎉 One paper is accepted by IJCV'25.
 - *2025.06*: &nbsp;🎉🎉 Two papers are accepted by ICCV'25.
 - *2025.05*: &nbsp;🎉🎉 Two papers are accepted by TMM'25. 
-- *2025.05*: &nbsp;🎉🎉 One paper is accepted by ICML’25. 
-- *2025.02*: &nbsp;🎉🎉 One paper is accepted by CVPR'25.
 
 # 📝 Publications 
 
