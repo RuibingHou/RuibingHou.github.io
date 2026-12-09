@@ -32,93 +32,23 @@ I am currently an Associate Professor in Visual Information Processing and Learn
 - *2025.09*: &nbsp;🎉🎉 One paper is accepted by IJCV'25.
 - *2025.06*: &nbsp;🎉🎉 Two papers are accepted by ICCV'25.
 
-# 📝 Publications 
+# 📝 Selected Publications 
+
+EMPIRE: Explicit Manipulation Planning as a Learnable Intermediate Representation for Egocentric Hand-Motion Forecasting, Wen Wang, **Ruibing Hou**, Hong Chang, Shiguang Shan, Xilin Chen (AAAI 2026)
+
+AnyMo: Scaling Any-Modality Conditional Motion Generation with Masked Modeling, Yiheng Li, Zhuo Li, **Ruibing Hou**, Yingjie Chen, Hong Chang, Hao Liu, Shiguang Shan (NeurIPS 2026)
 
 DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning, Mingshuang Luo, Shuang Liang, Zhengkun Rong, Yuxuan Luo, Tianshu Hu, **Ruibing Hou**, Hong Chang, Yong Li, Yuan Zhang, Mingyuan Gao (SIGGRAPH 2026)
 
 Revisiting Multimodal Positional Encoding in Vision-Language Models, Jie Huang, Xuejing Liu, Sibo Song, **Ruibing Hou**, Hong Chang, Junyang Lin, Shuai Bai (ICLR 2026)
 
-Bilateral Transformation of Biased Pseudo-Labels under Distribution Inconsistency, **Ruibing Hou**, Hong Chang*, Minyang Hu, Shiguang Shan, Xilin Chen (IJCV 2025)
+HIS-GPT: Towards 3D Human-In-Scene Multimodal Understanding, Jiahe Zhao, **Ruibing Hou***, Zejie Tian, Hong Chang, Shiguang Shan (ICCV 2025)
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICCV 2025</div><img src='images/his-gpt.png' alt="HIS-GPT"></div></div>
-<div class='paper-box-text' markdown="1">
+Morph: A Motion-free Physics Optimization Framework for Human Motion Generation, Zhuo Li, Mingshuang Luo, **Ruibing Hou***, Xin Zhao, Hao Liu, Hong Chang, Zimo Liu, Chen Li (ICCV 2025)
 
-[HIS-GPT: Towards 3D Human-In-Scene Multimodal Understanding](https://arxiv.org/pdf/2503.12955?)
+UniPose: A Unified Multimodal Framework for Human Pose Comprehension, Generation and Editing, Yiheng Li, **Ruibing Hou***, Hong Chang, Shiguang Shan, Xilin Chen, (CVPR 2025, Highlight)
 
-Jiahe Zhao, **Ruibing Hou***, Zejie Tian, Hong Chang, Shiguang Shan
-
-*International Conference on Computer Vision (ICCV) 2025.*
-
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICCV 2025</div><img src='images/morph.png' alt="morph"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Morph: A Motion-free Physics Optimization Framework for Human Motion Generation](https://arxiv.org/pdf/2411.14951)
-
-Zhuo Li, Mingshuang Luo, **Ruibing Hou***, Xin Zhao, Hao Liu, Hong Chang, Zimo Liu, Chen Li
-
-*International Conference on Computer Vision (ICCV) 2025.*
-
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TMM 2025</div><img src='images/refhuman.png' alt="refhuman"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[RefHCM: A Unified Model for Referring Perceptions in Human-Centric Scenarios](https://arxiv.org/pdf/2412.14643)
-
-Jie Huang, **Ruibing Hou***, Jiahe Zhao, Hong Chang, Shiguang Shan 
-
-*IEEE Transactions on Multimedia (TMM) 2025.*
-
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2025</div><img src='images/santa.png' alt="santa"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[MATS: An Audio Language Model under Text-only Supervision](https://arxiv.org/pdf/2502.13433)
-
-Wen Wang, **Ruibing Hou***, Hong Chang, Shiguang Shan, Xilin Chen 
-
-*International Conference on Machine Learning (ICML), 2025*
-
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2025</div><img src='images/unipose.png' alt="unipose"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[UniPose: A Unified Multimodal Framework for Human Pose Comprehension, Generation and Editing](https://arxiv.org/pdf/2411.16781)
-
-Yiheng Li, **Ruibing Hou***, Hong Chang, Shiguang Shan, Xilin Chen 
-
-*IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR, Highlight) 2025.*
-
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2024</div><img src='images/m3gpt.png' alt="m3gpt"></div></div>
-<div class='paper-box-text' markdown="1">
-[MGPT: An Advanced Multimodal, Multitask Framework for Motion Comprehension and Generation](https://arxiv.org/pdf/2405.16273)
-
-Mingshuang Luo, **Ruibing Hou***, Zhuo Li, Hong Chang, Zimo Liu, Yaowei Wang, Shiguang Shan
-
-*Neural Information Processing Systems (NeurIPS) 2024.*
-
-</div>
-</div>
-
-[UMFC: Unsupervised Multi-Domain Feature Calibration for Vision-Language Models](https://arxiv.org/pdf/2411.06921)
-
-Jiachen Liang, **Ruibing Hou***, Minyang Hu, Hong Chang, Shiguang Shan, Xilin Chen (NeurIPS 2024)
-
-[Triplet adaptation framework for robust semi-supervised learning](https://ieeexplore.ieee.org/abstract/document/10542567/)
-
-**Ruibing Hou**, Hong Chang, Bingpeng Ma, Shiguang Shan, Xilin Chen (TPAMI 2024)
-
+MGPT: An Advanced Multimodal, Multitask Framework for Motion Comprehension and Generation, Mingshuang Luo, **Ruibing Hou***, Zhuo Li, Hong Chang, Zimo Liu, Yaowei Wang, Shiguang Shan, (NeurIPS, 2024)
 
 # 🎖 Honors and Awards
 - 2022 Postdoctoral Innovation Talent Support Program, Ministry of Human Resources and Social Security of PRC (博士后创新人才支持计划)
